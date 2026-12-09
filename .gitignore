@@ -46,3 +46,6 @@ next-env.d.ts
 
 # Audit report and local build info
 /audit/
+
+.vercel
+.env*
