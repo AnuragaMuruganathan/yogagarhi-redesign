@@ -1726,6 +1726,7 @@ main > section {
   .campus-body {
     flex: 1;
     min-height: 0;
+    overflow: hidden; /* keeps the 10px slide-in of the text inside the panel */
   }
   .campus-plate {
     display: none;
