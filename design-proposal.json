@@ -1,0 +1,13 @@
+{
+  "site": "yogagarhi",
+  "industry": "yoga-school",
+  "style": { "primary": "#13 Contemporary Editorial", "supporting": ["#30 Duotone"], "layout": ["#28 Bento Editorial", "#63 Split-Screen Layout"], "interaction": ["#59 Kinetic Typography", "#72 Scroll-Triggered Animation"] },
+  "fonts": ["Cormorant Garamond"],
+  "palette": ["#0F7068", "#C8960C"],
+  "hero": "editorial split: cream panel with letter-by-letter Yogagarhi wordmark and gold spiral line-draw left, crossfading photo stack right",
+  "sections": ["split hero", "photo mosaic + checklist about", "three tall course cards with hover lift", "expanding three-campus accordion panels", "before/during/after stage switcher", "5px-gap bento of method tiles", "founder portrait + teacher strip", "dosha switcher", "retreat length selector with experience tiles", "review marquee", "gallery mosaic with lightbox", "faq accordion + cta image", "whatsapp enquiry form + contact", "teal footer band"],
+  "motifs": ["gold logo spiral drawn as an SVG stroke"],
+  "components": ["CampusAccordion", "StageSwitcher", "DoshaSwitcher", "RetreatSelector", "ReviewMarquee", "Lightbox", "WhatsAppForm", "SpiralDraw"],
+  "header": "sticky cream bar, spiral logo + wordmark left, menu centre-right, Apply now button",
+  "footer": "compact teal band with gold spiral, links in one row, contact, sanskrit line"
+}

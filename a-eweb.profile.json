@@ -1,0 +1,35 @@
+{
+  "site": "yogagarhi",
+  "originalUrl": "https://yogagarhi.com/",
+  "originalDomain": "yogagarhi.com",
+  "siteType": "single-page",
+  "industry": "yoga-school",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Cormorant Garamond", "allowed": ["Cormorant Garamond"], "maxFamilies": 1 },
+  "colours": { "brand": ["#0F7068", "#C8960C"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 17 },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": {
+    "primary": "#13 Contemporary Editorial",
+    "supporting": ["#30 Duotone"],
+    "layout": ["#28 Bento Editorial", "#63 Split-Screen Layout"],
+    "interaction": ["#59 Kinetic Typography", "#72 Scroll-Triggered Animation"]
+  },
+  "notes": [
+    "User: grid/tile gaps and inter-section spacing no more than 5px.",
+    "User: no play/pause buttons, no slide numbers or counters.",
+    "Single page consolidating the original multi-page site.",
+    "Original hero photo is only 1024px wide: never show it full-bleed at desktop widths."
+  ]
+}
